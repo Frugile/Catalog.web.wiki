@@ -1,0 +1,19 @@
+Dokumentacja todoRoutes
+
+# todoRoutes.route("/").get...
+* pobiera wszystkie obiekty Todo
+
+# todoRoutes.route("/getMaterials").get...
+* pobiera obiekty Materials
+
+# todoRoutes.route("/:id").get...
+* pobiera obiekt Todo o podanym id
+
+# todoRoutes.route("/add").post...
+* dodaje nowy obiekt Todo
+
+# todoRoutes.route("/update/:id").post...
+* edytuje istniejący obiekt Todo o podanym id
+
+# todoRoutes.route("/addMaterial").post...
+* dodaje nowy obiekt Material
