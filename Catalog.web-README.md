@@ -58,7 +58,13 @@ yarn start
 
 Open http://localhost:3000/ to view it in the browser.
 
-#### Test:
+#### Unit test:
+Terminal Catalog.web/fronend/:
+```
+yarn test
+```
+
+#### Integration test:
 To download cypress:
 ```
 npm install cypress --save-dev
