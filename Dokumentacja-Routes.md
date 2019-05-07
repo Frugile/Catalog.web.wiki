@@ -1,25 +1,22 @@
 Dokumentacja todoRoutes
 
-# todoRoutes.route("/").get...
-* pobiera wszystkie obiekty Todo
-
 # todoRoutes.route("/getMaterials").get...
-* pobiera obiekty Materials
+* pobiera obiekty Materials o wskazanych polach, sortując je według kodu materiału alfabetycznie
 
 # todoRoutes.route("/getMaterials/filterPrice").get...
-* pobiera obiekty Materials filtorwane w zakresie ceny minimalnej oraz maksymalnej
+* pobiera obiekty Materials filtorwane w zakresie ceny minimalnej oraz maksymalnej, sortując je według kodu materiału alfabetycznie
 
 # todoRoutes.route("/getMaterials/selectCategory").get...
-* pobiera obiekty Materials o wybranej, konkretnej kategorii 
-
-# todoRoutes.route("/:id").get...
-* pobiera obiekt Todo o podanym id
-
-# todoRoutes.route("/add").post...
-* dodaje nowy obiekt Todo
-
-# todoRoutes.route("/update/:id").post...
-* edytuje istniejący obiekt Todo o podanym id
+* pobiera obiekty Materials o wskazanych polach, o wybranej kategorii, sortując je według wskazanego sortowania 
 
 # todoRoutes.route("/addMaterial").post...
 * dodaje nowy obiekt Material
+
+# todoRoutes.route("/getMaterials/addToCart").get...
+* dodaje wybrany materiał do koszyka
+
+# todoRoutes.route("/getMaterials/getCart").get...
+* pobiera aktualną zawartość koszyka
+
+# todoRoutes.route("/getMaterials/updateCart").get...
+* uaktualnia dane koszyka
