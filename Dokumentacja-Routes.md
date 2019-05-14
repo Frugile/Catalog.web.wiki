@@ -20,3 +20,9 @@ Dokumentacja todoRoutes
 
 # todoRoutes.route("/getMaterials/updateCart").get...
 * uaktualnia dane koszyka
+
+# todoRoutes.route("/addSummary").post
+* dodaje podsumowanie zamówienia do BD
+
+# todoRoutes.route("/getOrders").get
+* zwraca podsumowania zamówień z BD 
