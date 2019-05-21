@@ -24,3 +24,18 @@ _let summary = new Schema({<br>_
     _email: {type: String},<br>_
     _basket: {type: JSON}  <br>_
 
+# User Model
+_let UserSchema = new Schema({<br>_
+  _name: {type: String},<br>_
+  _email: {type: String},<br>_
+  _password: {type: String},<br>_
+  _date: {type: Date,<br>_
+  _default: Date.now},<br>_
+  _companyName: {type: String,},<br>_
+  _address: {type: String},<br>_
+  _city: {type: String},<br>_
+  _zipCode: {type: String},<br>_
+  _nipCode: {type: String},<br>_
+  _cart: {type: JSON}<br>_
+
+
