@@ -3,7 +3,7 @@
 Web application that allows you to browse the store's offer of upholstery materials and place an order - using MERN Stack (MongoDB, Express, React, Node.js)
 
 
-![](catalogwebgif.gif)
+![functionalities Show](https://github.com/Frugile/Catalog.web/blob/master/catalogwebgif.gif)
 
 
 ## Getting Started
