@@ -26,3 +26,6 @@
  - [x] Zapisanie danych do faktury,
  - [ ] Edycja danych do faktury,
 
+**Wizualizacja w postaci gif:**
+![functionalities Show](https://github.com/Frugile/Catalog.web/blob/master/catalogwebgif.gif)
+
