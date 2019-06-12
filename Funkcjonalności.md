@@ -7,7 +7,7 @@
  - [ ] Przyznawanie uprawnień użytkownikom, 
  - [x] Wyświetlanie złożonych zamówień,
  - [x] Aplikacja webowa (Funkcjonalność dodatkowa) pozwalająca na wyświetlanie zamówienia i odznaczanie jego stopnia realizacji,
- - [ ] Tryb offline, 
+ - [x] Tryb offline, 
  - [x] Powiadomienie mailowe o złożonym zamówieniu,
  
  **Gość:**  
@@ -17,14 +17,15 @@
  - [ ] Wyświetlanie powiększenia zdjęcia przedmiotu, 
  - [x] Wybór kategorii przedmiotów do wyświetlania, 
  - [x] Wybór wielu kategorii do wyświetlenia, 
- - [ ] Dodawanie przedmiotów do zamówienia, 
- - [ ] Wyświetlanie koszyka z zamówieniem, 
+ - [x] Dodawanie przedmiotów do zamówienia, 
+ - [x] Wyświetlanie koszyka z zamówieniem, 
  - [x] Edycja zamawianej ilości w koszyku, 
  - [x] Składanie zamówienia,
  - [x] Zakładanie konta i logowanie, 
  - [x] Wyświetlanie historii złożonych zamówień,
  - [x] Zapisanie danych do faktury,
  - [ ] Edycja danych do faktury,
+ - [ ] Generowanie faktury pdf,
 
 **Wizualizacja w postaci gif:**
 ![functionalities Show](https://github.com/Frugile/Catalog.web/blob/master/catalogwebgif.gif)
